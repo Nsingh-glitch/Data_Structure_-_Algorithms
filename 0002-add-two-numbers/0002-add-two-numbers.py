@@ -3,33 +3,42 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-def Ll(x,y):
-    n=Node(x)
-    y.next=n
 class Solution:
-    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:
+    def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
         dummy=ListNode(-1)
         curr=dummy
-        t1=l1
-        t2=l2
         carry=0
-        while t1!=None or t2!=None:
-            Sum=carry
-            if t1:Sum+=t1.val
-            if t2:Sum+=t2.val
-            carry=Sum//10
-            n=ListNode(Sum % 10)
-            curr.next=n
+        while l1 and l2:
+            s=l1.val+l2.val+carry
+            carry=s//10
+            s%=10
+            new=ListNode(s)
+            curr.next=new
             curr=curr.next
 
-            if t1:t1=t1.next
-            if t2:t2=t2.next
-        if carry==1:
-            new=ListNode(1)
+            l1=l1.next
+            l2=l2.next
+        while l1:
+            s=l1.val+carry
+            carry=s//10
+            s%=10
+            new=ListNode(s)
             curr.next=new
+            curr=curr.next
+
+            l1=l1.next
+        while l2:
+            s=l2.val+carry
+            carry=s//10
+            s%=10
+            new=ListNode(s)
+            curr.next=new
+            curr=curr.next
+
+            l2=l2.next
+        if carry:
+            new=ListNode(carry)
+            curr.next=new
+            curr=curr.next
         return dummy.next
-            
-
-            
-
         
