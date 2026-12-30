@@ -27,6 +27,7 @@ Collection of LeetCode questions!
 | [0063-unique-paths-ii](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0085-maximal-rectangle) |
@@ -417,12 +418,14 @@ Collection of LeetCode questions!
 | [0039-combination-sum](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0257-binary-tree-paths) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0222-count-complete-tree-nodes) |
 | [1386-cinema-seat-allocation](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/1386-cinema-seat-allocation) |
