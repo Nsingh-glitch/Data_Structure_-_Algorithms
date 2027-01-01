@@ -1,21 +1,22 @@
 class Solution:
-    def merge(self, intervals: List[List[int]]) -> List[List[int]]:
+    def merge(self, intervals: list[list[int]]) -> list[list[int]]:
         intervals.sort()
-
+        st=[intervals[0]]
+        n=len(intervals)
         ans=[]
-        for i in intervals:
-            u,v=i[0],i[1]
-
-            if not ans:
-                ans.append(i)
-                continue
-            t=ans[-1]
-            if t[1]>=u:
-                ans.pop()
-                ans.append([t[0],max(v,t[1])])
+        for i in range(1,n):
+            if st:
+                u1,v1=st.pop()
+                u2,v2=intervals[i][0],intervals[i][1]
+                if v1>=u2:
+                    st.append([u1,max(v1,v2)])
+                else:
+                    ans.append([u1,v1])
+                    st.append(intervals[i])
             else:
-                ans.append(i)
-            
-        return ans
+                st.append(intervals[i])
 
-        
+        while st:
+            ans.append(st.pop())
+
+        return ans
