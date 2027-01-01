@@ -716,6 +716,7 @@ Collection of LeetCode questions!
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/Nsingh-glitch/Data_Structure_-_Algorithms/tree/master/0455-assign-cookies) |
 ## Bracket Sequences
 |  |
